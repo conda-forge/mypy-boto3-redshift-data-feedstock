@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy-boto3-redshift-data
-  version: "1.44.20"
+  version: "1.45.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: f6cc77ee4ebe133aadaa8025c82b8a2aeda98d4548b627e1b8af7e9fc6e978c0
+  sha256: 0786de666ac71755185601950f09dc1456331c3f4221555bba05896ab4268fdb
 
 build:
   number: 0
